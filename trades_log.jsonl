@@ -168,3 +168,5 @@
 {"ts": "2026-12-02T13:11:29.728536+00:00", "type": "start", "mode": "RÉEL 💸", "dry_run": false, "watchlist": ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA"]}
 {"ts": "2026-12-02T13:11:30.099423+00:00", "type": "market_closed", "next_open": "2026-12-02 09:30:00-05:00"}
 {"ts": "2026-12-03T17:23:49.466545+00:00", "type": "start", "mode": "RÉEL 💸", "dry_run": false, "watchlist": ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA"]}
+{"ts": "2026-12-04T22:40:02.045568+00:00", "type": "start", "mode": "RÉEL 💸", "dry_run": false, "watchlist": ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA"]}
+{"ts": "2026-12-04T22:40:02.262200+00:00", "type": "market_closed", "next_open": "2026-12-07 09:30:00-05:00"}
